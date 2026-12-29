@@ -108,6 +108,14 @@
       "manifest_sha256": "92ae2ea7f1a54e512ceb907fdb2e8249039773f91a5c50c2fd7a3d9268a0defc",
       "deb_sha256": "2d0a167688f018edfbfe106e751ca8b94de5b2a58d5914b19b0236d63afbc564",
       "deb_size": 1918520
+    },
+    {
+      "version": "2.0.1",
+      "tag": "v2.0.1",
+      "commit": "d0cd4ebe4114ca2ccef4323704dc44b4d981be64",
+      "manifest_sha256": "b4768d0a7e362bbab25c95930b06a6812aeea874447bef0d0637f3e0f17b823a",
+      "deb_sha256": "c475a3312b1c6734dabfe77a95d6963d3a27416d7a32cae607ba8c31a9520e0b",
+      "deb_size": 1926800
     }
   ]
 }
